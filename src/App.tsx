@@ -12,7 +12,7 @@ import HeroCategories from "./components/home/HeroCategories";
 import Services from "./components/home/Services";
 import ProductGrid from "./features/products/ProductGrid";
 import FeaturedPosts from "./components/home/FeaturedPosts";
-import Testimonials from "./components/home/Testimonial";
+import Testimonials from "./components/home/Testimonials";
 import CtaBanner from "./components/home/CtaBanner";
 
 const App = () => {
